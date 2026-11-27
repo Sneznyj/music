@@ -5299,3 +5299,8 @@ summary a > svg,
 .pa-btns + .band-row {
   margin: 0 0 10px;
 }
+
+/* О песне: текст для читателя и поиска (seo.text у песни) */
+.song-about h2 { margin-top: 1.4em; }
+.song-about h2:first-child { margin-top: 0; }
+.song-about p { max-width: 72ch; line-height: 1.65; }
